@@ -27,7 +27,7 @@ section .text
     global main         
     
 main:
-    ; Part B
+    mov rbp, rsp; for correct debugging
     movzx rax, byte [byte_value]
     movzx rbx, word [word_value]
     
@@ -45,7 +45,7 @@ main:
     mov [second_copy], rax
     
     mov rax, [first_number]
-    mov rbx, [second_number] 
+    mov rbx, [first_copy] 
     cmp rax, rbx
     jne values_different
     

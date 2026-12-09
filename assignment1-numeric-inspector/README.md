@@ -79,7 +79,7 @@ The program implements the following operations:
 
 For 64-bit unsigned division, rdx and rax registers contain the dividend. rax receives the quotient, while rdx receives the remainder. rdx is cleared before division because the dividend is a positive value that fits in 64 bits.
 
-Results:\
+Results:
 
 | Operation         | Expected result | Actual result | 
 |---|---:|---:|
@@ -94,15 +94,11 @@ Results:\
 
 
 Screenshots:
-![img1](docs/screenshots/assignment1ProperExecute.PNG)
-
-Screenshot showing the program source code and successful execution.
-
-Screenshot showing register values after arithmetic operations.
-
-Screenshot showing the stored results in memory.
-
-Screenshot demonstrating the copied values and their verification.
+![img1](docs/screenshots/assignment1ProperExecute.PNG) 
+-------
+![img2](docs/screenshots/assignment1VariablesRealTime.PNG)
+-------
+![img3](docs/screenshots/assignment1VariablesRealTime2.PNG)
 
 ### E. Instructions to Assemble and Run
 
