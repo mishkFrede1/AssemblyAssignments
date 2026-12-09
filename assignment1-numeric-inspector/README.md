@@ -81,16 +81,16 @@ For 64-bit unsigned division, rdx and rax registers contain the dividend. rax re
 
 Results:\
 
-| Operation         | Expected result | Actual result | \
-| ----------------- | --------------- | ------------- | \
-| First value copy  | 125             | 125           | \
-| Second value copy | 8               | 8             | \
-| Addition          | 133             | 133           | \
-| Subtraction       | 117             | 117           | \
-| Multiplication    | 1000            | 1000          | \
-| Division quotient | 15              | 15            | \
-| Division remainde | 5               | 5             | \
-| Signed addition   | -29             | -29           | \
+| Operation         | Expected result | Actual result | 
+|---|---:|---:|
+| First value copy  | 125             | 125           | 
+| Second value copy | 8               | 8             | 
+| Addition          | 133             | 133           | 
+| Subtraction       | 117             | 117           | 
+| Multiplication    | 1000            | 1000          | 
+| Division quotient | 15              | 15            | 
+| Division remainde | 5               | 5             | 
+| Signed addition   | -29             | -29           | 
 
 
 Screenshots:
