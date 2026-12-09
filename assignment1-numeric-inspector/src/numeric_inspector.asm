@@ -69,7 +69,7 @@ main:
     
     
     ; Division: 125 \ 8 = quotient 15, remainder 5
-    mov rax [first_number]
+    mov rax, [first_number]
     xor rdx, rdx
     mov rbx, [second_number]
     div rbx
@@ -78,7 +78,7 @@ main:
     
     
     ; Signed addition: -37 + 8 = -29
-    mov rax [signed_number]
+    mov rax, [signed_number]
     add rax, [second_number]
     mov [signed_result], rax
     
