@@ -79,16 +79,17 @@ The program implements the following operations:
 
 For 64-bit unsigned division, rdx and rax registers contain the dividend. rax receives the quotient, while rdx receives the remainder. rdx is cleared before division because the dividend is a positive value that fits in 64 bits.
 
-Results:
-Operation ----------- Expected result ----------- Actual result
-First value copy      125                         125
-Second value copy     8                           8
-Addition              133                         133
-Subtraction           117                         117
-Multiplication        1000                        1000
-Division quotient     15                          15
-Division remainder    5                           5
-Signed addition       -29                         -29   
+Results:\
+| Operation         | Expected result | Actual result | \
+| ----------------- | --------------- | ------------- | \
+| First value copy  | 125             | 125           | \
+| Second value copy | 8               | 8             | \
+| Addition          | 133             | 133           | \
+| Subtraction       | 117             | 117           | \
+| Multiplication    | 1000            | 1000          | \
+| Division quotient | 15              | 15            | \
+| Division remainde | 5               | 5             | \
+| Signed addition   | -29             | -29           | \
 
 
 Screenshots:
