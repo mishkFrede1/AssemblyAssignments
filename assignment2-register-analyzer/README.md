@@ -291,7 +291,7 @@ Result: 0xC3
 
 All four results are stored in separate memory variables.
 Screenshot – Bitwise operation results:
-![capture](docs/screenshots/Capture12.png)
+![capture](docs/screenshots/Capture12.PNG)
 
 ## F. Instructions to Compile and Run
 
