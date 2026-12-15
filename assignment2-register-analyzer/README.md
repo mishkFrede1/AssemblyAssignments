@@ -54,11 +54,11 @@ mov eax, 0xAABBCCDD
 
 Writing to EAX automatically clears the upper 32 bits of RAX. So after the last instruction, RAX becomes `0x00000000AABBCCDD`.
 
-![capture](docs/screenshots/Capture1.png)
-![capture](docs/screenshots/Capture2.png)
-![capture](docs/screenshots/Capture3.png)
-![capture](docs/screenshots/Capture4.png)
-![capture](docs/screenshots/Capture5.png)
+![capture](docs/screenshots/Capture1.PNG)
+![capture](docs/screenshots/Capture2.PNG)
+![capture](docs/screenshots/Capture3.PNG)
+![capture](docs/screenshots/Capture4.PNG)
+![capture](docs/screenshots/Capture5.PNG)
 
 ### Special-Purpose Registers
 
@@ -102,8 +102,8 @@ mov rax, rbx
 
 Here, the contents of RBX are copied into RAX.
 
-![capture](docs/screenshots/Capture6.png)
-![capture](docs/screenshots/Capture7.png)
+![capture](docs/screenshots/Capture6.PNG)
+![capture](docs/screenshots/Capture7.PNG)
 
 ### 3. Direct Memory Addressing
 
@@ -180,7 +180,7 @@ The array contains:
 The results are stored in separate memory variables for inspection.
 Screenshots - Memory addressing operations:
 
-![capture](docs/screenshots/Capture8.png)
+![capture](docs/screenshots/Capture8.PNG)
 
 ## D. Processor Flags
 
@@ -212,9 +212,9 @@ Overflow Flag is used for signed arithmetic. In an 8-bit signed integer, the max
 
 
 Screenshot – RFLAGS after arithmetic operations:
-![capture](docs/screenshots/Capture9.png)
-![capture](docs/screenshots/Capture10.png)
-![capture](docs/screenshots/Capture11.png)
+![capture](docs/screenshots/Capture9.PNG)
+![capture](docs/screenshots/Capture10.PNG)
+![capture](docs/screenshots/Capture11.PNG)
 
 ## E. Bitwise Operations
 
