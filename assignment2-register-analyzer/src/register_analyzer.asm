@@ -13,6 +13,9 @@ section .data
     third_value dq 0
     fifth_value dq 0
     indexed_value dq 0
+    
+    
+    
 
 section .text
 
@@ -30,9 +33,13 @@ main:
     
     ; part B1
     mov rax, 0x123456789ABCDEF0
+    check_rax:
     mov al, 0x55
+    check_rax:
     mov ax, 0x1122
+    check_rax:
     mov eax, 0xAABBCCDD
+    check_rax:
     
     
     ; part A2
@@ -59,6 +66,28 @@ main:
     mov [rel third_value], rax
     mov rax, [rbx + 32]
     mov [rel fifth_value], rax
+    
+    
+    ; part A3
+    mov rax, 25
+    sub rax, 25
+    check_zf:
+    
+    ; part B3 C3
+    mov ax, 3
+    sub ax, 5
+    check_cf_sf
+    
+    ; part D3
+    mov al, 127
+    add al, 1
+    check_of:
+    
+    
+    ; part A4
+    
+    
+    
     
     
     
