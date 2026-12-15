@@ -15,6 +15,12 @@ section .data
     indexed_value dq 0
     
     
+    bit_a db 0x3C
+    bit_b db 0x0F
+    and_result db 0
+    or_result db 0
+    xor_result db 0
+    not_result db 0
     
 
 section .text
@@ -35,11 +41,11 @@ main:
     mov rax, 0x123456789ABCDEF0
     check_rax:
     mov al, 0x55
-    check_rax:
+    check_rax2:
     mov ax, 0x1122
-    check_rax:
+    check_rax3:
     mov eax, 0xAABBCCDD
-    check_rax:
+    check_rax4:
     
     
     ; part A2
@@ -76,7 +82,7 @@ main:
     ; part B3 C3
     mov ax, 3
     sub ax, 5
-    check_cf_sf
+    check_cf_sf:    
     
     ; part D3
     mov al, 127
@@ -85,7 +91,25 @@ main:
     
     
     ; part A4
+    mov al, [bit_a]
+    and al, [bit_b]
+    mov [rel and_result], al
     
+    ; part B4
+    mov al, [bit_a]
+    or al, [rel bit_b]
+    mov [rel or_result], al
+   
+   
+    ; part C4
+    mov al, [bit_a]
+    xor al, [rel bit_b]
+    mov [rel xor_result], al
+    
+    ; part D4
+    mov al, [bit_a]
+    not al
+    mov [rel not_result], al
     
     
     
