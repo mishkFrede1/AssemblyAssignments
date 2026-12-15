@@ -28,20 +28,38 @@ main:
     mov al, [rel byte_data]
     mov dx, [rel word_data]
     
-    ; part A2
+    ; part B1
     mov rax, 0x123456789ABCDEF0
     mov al, 0x55
     mov ax, 0x1122
     mov eax, 0xAABBCCDD
     
     
-    ; part B1
+    ; part A2
     mov rax, rbx
     
     mov rcx, 100
     mov rdx, 0x1234
     
     ; part B2
+    mov rax, [rel numbers]
+    mov [rel first_direct], rax
+    
+    lea rbx, [rel numbers]
+    mov rax, [rbx]
+    mov [first_indirect], rax
+    
+    mov rcx, 2
+    mov rax, [rbx + rcx*8]
+    mov [rel indexed_value], rax
+    
+    mov rax, [rbx + 8]
+    mov [rel second_value], rax
+    mov rax, [rbx + 16]
+    mov [rel third_value], rax
+    mov rax, [rbx + 32]
+    mov [rel fifth_value], rax
+    
     
     
     
